@@ -1,0 +1,21 @@
+9/30/25, 2:29 AM	[LOG] InstanceLoader	DatabaseModule dependencies initialized
+9/30/25, 2:29 AM	[LOG] InstanceLoader	MyLoggerModule dependencies initialized
+9/30/25, 2:29 AM	[LOG] InstanceLoader	ThrottlerModule dependencies initialized
+9/30/25, 2:29 AM	[LOG] InstanceLoader	AppModule dependencies initialized
+9/30/25, 2:29 AM	[LOG] InstanceLoader	EmployeeModule dependencies initialized
+9/30/25, 2:29 AM	[LOG] InstanceLoader	UsersModule dependencies initialized
+9/30/25, 2:29 AM	[LOG] RoutesResolver	UsersController {/lessons/api/users}:
+9/30/25, 2:29 AM	[LOG] RouterExplorer	Mapped {/lessons/api/users, GET} route
+9/30/25, 2:29 AM	[LOG] RouterExplorer	Mapped {/lessons/api/users/:id, GET} route
+9/30/25, 2:29 AM	[LOG] RouterExplorer	Mapped {/lessons/api/users, POST} route
+9/30/25, 2:29 AM	[LOG] RouterExplorer	Mapped {/lessons/api/users/:id, PATCH} route
+9/30/25, 2:29 AM	[LOG] RouterExplorer	Mapped {/lessons/api/users/:id, DELETE} route
+9/30/25, 2:29 AM	[LOG] RoutesResolver	EmployeeController {/lessons/api/employee}:
+9/30/25, 2:29 AM	[LOG] RouterExplorer	Mapped {/lessons/api/employee, POST} route
+9/30/25, 2:29 AM	[LOG] RouterExplorer	Mapped {/lessons/api/employee, GET} route
+9/30/25, 2:29 AM	[LOG] RouterExplorer	Mapped {/lessons/api/employee/:id, GET} route
+9/30/25, 2:29 AM	[LOG] RouterExplorer	Mapped {/lessons/api/employee/:id, PATCH} route
+9/30/25, 2:29 AM	[LOG] RouterExplorer	Mapped {/lessons/api/employee/:id, DELETE} route
+9/30/25, 2:29 AM	[LOG] NestApplication	Nest application successfully started
+9/30/25, 2:29 AM	[LOG] NestFactory	Starting Nest application...
+9/30/25, 2:37 AM	[LOG] undefined	Creating a new employee
